@@ -1,0 +1,265 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  overflow-x: hidden;
+  position: relative;
+  background: #080b12;
+  font-family: "Inter", sans-serif;
+}
+
+/* Background Glow */
+
+.background-glow {
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  filter: blur(130px);
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.glow-one {
+  background: #5940ff;
+  top: -100px;
+  left: -100px;
+}
+
+.glow-two {
+  background: #00c8ff;
+  bottom: -100px;
+  right: -100px;
+}
+
+/* Calculator */
+
+.calculator {
+  position: relative;
+  z-index: 1;
+  width: 390px;
+  padding: 30px;
+  border-radius: 32px;
+  background: linear-gradient(
+    145deg,
+    rgba(26, 31, 46, 0.96),
+    rgba(13, 17, 28, 0.98)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 35px 100px rgba(0, 0, 0, 0.6),
+    inset 0 1px rgba(255, 255, 255, 0.08);
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 45px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #7160ff, #32c9ff);
+  color: white;
+  font-size: 26px;
+  box-shadow: 0 5px 20px rgba(91, 112, 255, 0.35);
+}
+
+.logo h2 {
+  font-size: 17px;
+  letter-spacing: 3px;
+  color: #fff;
+}
+
+.logo span {
+  display: block;
+  margin-top: 4px;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  color: #747e94;
+}
+
+.status {
+  color: #8e9aae;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.status span {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #35e5a0;
+  box-shadow: 0 0 10px #35e5a0;
+  margin-right: 5px;
+}
+
+/* Display */
+
+.display {
+  min-height: 190px;
+  padding: 20px 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.display-label {
+  color: #69758b;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.expression {
+  color: #78859c;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.result {
+  color: #ffffff;
+  font-size: 60px;
+  font-weight: 600;
+  letter-spacing: -3px;
+  text-shadow: 0 0 25px rgba(91, 169, 255, 0.15);
+}
+
+.display-line {
+  width: 100%;
+  height: 1px;
+  margin-top: 25px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(100, 151, 255, 0.4),
+    transparent
+  );
+}
+
+/* Buttons */
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px;
+  margin-top: 15px;
+}
+
+button {
+  height: 67px;
+  border: 1px solid rgba(255, 255, 255, 0.045);
+  border-radius: 19px;
+  background: linear-gradient(145deg, #252c3d, #1a2030);
+  color: #e8edf7;
+  font-family: inherit;
+  font-size: 21px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 5px 7px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  background: #303b52;
+  border-color: rgba(107, 165, 255, 0.3);
+  box-shadow: 0 8px 22px rgba(42, 126, 255, 0.12);
+}
+
+button:active {
+  transform: scale(0.94);
+}
+
+/* Utility */
+
+.utility {
+  color: #65d9ff;
+  background: linear-gradient(145deg, #243c50, #1c293c);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Operators */
+
+.operator {
+  color: #b8a8ff;
+  background: linear-gradient(145deg, #38325c, #252440);
+  font-size: 25px;
+}
+
+/* Equal */
+
+.equal {
+  color: #ffffff;
+  font-size: 27px;
+  background: linear-gradient(135deg, #7165ff, #3c9dff);
+  border: none;
+  box-shadow: 0 7px 25px rgba(76, 112, 255, 0.3);
+}
+
+.equal:hover {
+  background: linear-gradient(135deg, #897eff, #51b5ff);
+  box-shadow: 0 10px 30px rgba(76, 112, 255, 0.45);
+}
+
+/* Zero */
+
+.zero {
+  grid-column: span 2;
+}
+
+/* Footer */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 27px;
+  color: #59647a;
+  font-size: 8px;
+  letter-spacing: 1.2px;
+}
+
+/* Responsive */
+
+@media (max-width: 430px) {
+  .calculator {
+    width: 100%;
+    padding: 22px;
+  }
+
+  button {
+    height: 60px;
+    border-radius: 16px;
+  }
+
+  .result {
+    font-size: 50px;
+  }
+}
