@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusFlow - Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- top title -->
+    <div class="app">
+      <header>
+        <div class="logo">✦ FocusFlow</div>
+        <p>Make today count.</p>
+      </header>
+
+      <!-- welcome section -->
+
+      <section class="welcome">
+        <div>
+          <p class="small">YOUR PERSONAL WORKSPACE</p>
+          <h1>Stay focused.<br /><span>Get things done.</span></h1>
+        </div>
+        <div class="emoji">🚀</div>
+      </section>
+
+      <!-- stats section -->
+
+      <section class="stats">
+        <div class="stat-card">
+          <p>Total Tasks</p>
+          <h2 id="totalTasks">0</h2>
+        </div>
+        <div class="stat-card">
+          <p>Completed</p>
+          <h2 id="completedTasks">0</h2>
+        </div>
+        <div class="stat-card">
+          <p>Remaining</p>
+          <h2 id="remainingTasks">0</h2>
+        </div>
+      </section>
+
+      <!-- progress section -->
+
+      <section class="progress-card">
+        <div class="progress-info">
+          <h3>Daily Progress</h3>
+          <span id="progressText">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+      </section>
+
+      <!-- todo section -->
+
+      <section class="todo-section">
+        <h2>My Tasks</h2>
+
+        <div class="input-area">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="What needs to be done?"
+          />
+          <button id="addBtn">+ Add Task</button>
+        </div>
+
+        <!-- filter buttons -->
+
+        <div class="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="active">Active</button>
+          <button class="filter" data-filter="completed">Completed</button>
+        </div>
+
+        <!-- task list -->
+
+        <ul id="taskList"></ul>
+
+        <!-- empty message -->
+
+        <p id="emptyMessage">✨ No tasks here. Add something new!</p>
+
+        <!-- clear completed button -->
+
+        <button id="clearBtn">Clear Completed Tasks</button>
+      </section>
+
+      <footer>Made with ♥ FocusFlow</footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
